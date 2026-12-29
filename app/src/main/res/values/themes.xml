@@ -1,0 +1,4 @@
+<resources>
+    <color name="indigo">#202A63</color>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
